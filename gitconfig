@@ -1,9 +1,0 @@
-# This is Git's per-user configuration file.
-[user]
-	name = Jaemin Hong
-	email = bjmhong0120@gmail.com
-# Please adapt and uncomment the following lines:
-#	name = Jaemin Hong
-#	email = bjmhong0120@gmail.com
-[credential]
-	helper = osxkeychain
